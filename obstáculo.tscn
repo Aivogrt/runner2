@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://mv0k6wshmuy1"]
+
+[ext_resource type="Texture2D" uid="uid://c8htny6n0xuen" path="res://Assets Godot Runner/thorn.png" id="1_gm5w2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6lhg7"]
+size = Vector2(15, 4)
+
+[node name="Obstáculo" type="Area2D" unique_id=267617917]
+
+[node name="ImagemObstaculo" type="Sprite2D" parent="." unique_id=430189093]
+texture_filter = 1
+position = Vector2(8, 8)
+texture = ExtResource("1_gm5w2")
+
+[node name="CorpoObstaculo" type="CollisionShape2D" parent="." unique_id=391727059]
+position = Vector2(7.5, 14)
+shape = SubResource("RectangleShape2D_6lhg7")
